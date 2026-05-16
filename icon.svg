@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17243a"/><stop offset="1" stop-color="#02050b"/></linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".2" stop-color="#7d8898"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#333b47"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#48a6ff" stop-opacity=".95"/><stop offset="1" stop-color="#003b82"/></radialGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="20" stdDeviation="22" flood-opacity=".45"/></filter>
+  </defs>
+  <rect x="22" y="22" width="980" height="980" rx="220" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="382" fill="#06080d" stroke="url(#chrome)" stroke-width="24" filter="url(#shadow)"/>
+  <circle cx="512" cy="512" r="300" fill="#f6f6f3" stroke="url(#chrome)" stroke-width="12"/>
+  <path d="M512 212 A300 300 0 0 0 212 512 L512 512Z" fill="url(#glow)"/>
+  <path d="M512 512 L812 512 A300 300 0 0 1 512 812Z" fill="#0054b8"/>
+  <path d="M512 212 A300 300 0 0 1 812 512 L512 512Z" fill="#f7f7f4"/>
+  <path d="M212 512 A300 300 0 0 0 512 812 L512 512Z" fill="#f7f7f4"/>
+  <rect x="170" y="430" width="684" height="164" rx="38" fill="#080a0f" stroke="url(#chrome)" stroke-width="10"/>
+  <text x="512" y="345" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="96" fill="#fff" stroke="#1b1b1b" stroke-width="4">OH</text>
+  <text x="512" y="553" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="104" letter-spacing="8" fill="url(#chrome)">S.H.I.T.</text>
+  <path d="M192 730c88 96 198 145 320 145s232-49 320-145" fill="none" stroke="#1f8cff" stroke-width="18" stroke-linecap="round" opacity=".85"/>
+</svg>
